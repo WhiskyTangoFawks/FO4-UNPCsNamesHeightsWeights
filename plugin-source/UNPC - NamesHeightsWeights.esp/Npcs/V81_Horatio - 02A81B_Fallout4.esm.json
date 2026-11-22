@@ -13,16 +13,6 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BoughtHaircutAV",
-            "Object": "043C2B:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "HaircutCost",
-            "Object": "043C28:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "AnimFaceArchetypePlayer",
             "Object": "0D755E:Fallout4.esm"
           },
@@ -30,6 +20,16 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "BarberChair",
             "Object": "0D3FC2:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BoughtHaircutAV",
+            "Object": "043C2B:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "HaircutCost",
+            "Object": "043C28:Fallout4.esm"
           }
         ]
       }

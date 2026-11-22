@@ -68,6 +68,12 @@
   "Items": [
     {
       "Item": {
+        "Item": "04F4DE:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
         "Item": "02332A:Fallout4.esm",
         "Count": 1
       }
@@ -81,12 +87,6 @@
     {
       "Item": {
         "Item": "0D8576:Fallout4.esm",
-        "Count": 1
-      }
-    },
-    {
-      "Item": {
-        "Item": "04F4DE:DLCNukaWorld.esm",
         "Count": 1
       }
     }

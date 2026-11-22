@@ -12,6 +12,11 @@
         "Name": "workshopnpcscript",
         "Properties": [
           {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          },
+          {
             "MutagenObjectType": "ScriptBoolProperty",
             "Name": "bCommandable"
           },
@@ -24,11 +29,6 @@
             "MutagenObjectType": "ScriptBoolProperty",
             "Name": "bWork24Hours",
             "Data": true
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WorkshopParent",
-            "Object": "02058E:Fallout4.esm"
           }
         ]
       }

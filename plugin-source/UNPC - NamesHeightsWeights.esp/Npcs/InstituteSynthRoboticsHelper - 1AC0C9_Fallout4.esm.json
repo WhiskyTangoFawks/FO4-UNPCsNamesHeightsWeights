@@ -28,8 +28,8 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MQ207EnemyMarker04",
-            "Object": "21574C:Fallout4.esm"
+            "Name": "MQ207EnemyMarker02",
+            "Object": "21574A:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -38,13 +38,13 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "PlayerInstitute_Joined",
-            "Object": "1E2F27:Fallout4.esm"
+            "Name": "MQ207EnemyMarker04",
+            "Object": "21574C:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MQ207EnemyMarker02",
-            "Object": "21574A:Fallout4.esm"
+            "Name": "PlayerInstitute_Joined",
+            "Object": "1E2F27:Fallout4.esm"
           }
         ]
       }

@@ -140,10 +140,10 @@
       "AttackData": {
         "DamageMult": 1.0,
         "Chance": 1.0,
-        "StrikeAngle": 50.0,
+        "StrikeAngle": 35.0,
         "ActionPointsMult": 1.0
       },
-      "AttackEvent": "meleeattackBackStart"
+      "AttackEvent": "MeleeBaseState to BerserkEnter.hkt"
     },
     {
       "AttackData": {
@@ -170,28 +170,6 @@
         "DamageMult": 1.0,
         "Chance": 1.0,
         "Flags": [
-          "RotatingAttack"
-        ],
-        "AttackAngle": -180.0,
-        "StrikeAngle": 50.0,
-        "ActionPointsMult": 1.0
-      },
-      "AttackEvent": "meleeattackBehindStart"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 1.0,
-        "StrikeAngle": 50.0,
-        "ActionPointsMult": 1.0
-      },
-      "AttackEvent": "meleeattackForwardStart"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 1.0,
-        "Flags": [
           "PowerAttack"
         ],
         "StrikeAngle": 50.0,
@@ -208,37 +186,6 @@
         "ActionPointsMult": 1.0
       },
       "AttackEvent": "meleeAttackGunSynth"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 1.0,
-        "StrikeAngle": 50.0,
-        "ActionPointsMult": 1.0
-      },
-      "AttackEvent": "meleeattackLeftStart"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 1.0,
-        "StrikeAngle": 35.0,
-        "ActionPointsMult": 1.0
-      },
-      "AttackEvent": "meleeattackParalyzingStart"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.5,
-        "Chance": 1.0,
-        "Flags": [
-          "PowerAttack"
-        ],
-        "StrikeAngle": 50.0,
-        "ActionPointsMult": 1.0,
-        "StaggerOffset": 1
-      },
-      "AttackEvent": "meleeattackPowerBackStart"
     },
     {
       "AttackData": {
@@ -278,6 +225,100 @@
         "StaggerOffset": 1
       },
       "AttackEvent": "meleeAttackPowerGun"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "ContinuousAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeAttackRipperStart"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Flags": [
+          "ContinuousAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeAttackShredder"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 50.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeAttackStartStagger"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 50.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeattackBackStart"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": -180.0,
+        "StrikeAngle": 50.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeattackBehindStart"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 50.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeattackForwardStart"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 50.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeattackLeftStart"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeattackParalyzingStart"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.5,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 50.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeattackPowerBackStart"
     },
     {
       "AttackData": {
@@ -359,29 +400,6 @@
       "AttackData": {
         "DamageMult": 1.0,
         "Chance": 1.0,
-        "Flags": [
-          "ContinuousAttack"
-        ],
-        "StrikeAngle": 35.0,
-        "ActionPointsMult": 1.0
-      },
-      "AttackEvent": "meleeAttackRipperStart"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Flags": [
-          "ContinuousAttack"
-        ],
-        "StrikeAngle": 35.0,
-        "ActionPointsMult": 1.0
-      },
-      "AttackEvent": "meleeAttackShredder"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 1.0,
         "StrikeAngle": 50.0,
         "ActionPointsMult": 1.0
       },
@@ -422,24 +440,6 @@
         "StaggerOffset": 1
       },
       "AttackEvent": "meleeattackStartPower"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 1.0,
-        "StrikeAngle": 50.0,
-        "ActionPointsMult": 1.0
-      },
-      "AttackEvent": "meleeAttackStartStagger"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
-        "Chance": 1.0,
-        "StrikeAngle": 35.0,
-        "ActionPointsMult": 1.0
-      },
-      "AttackEvent": "MeleeBaseState to BerserkEnter.hkt"
     }
   ],
   "BodyData": {

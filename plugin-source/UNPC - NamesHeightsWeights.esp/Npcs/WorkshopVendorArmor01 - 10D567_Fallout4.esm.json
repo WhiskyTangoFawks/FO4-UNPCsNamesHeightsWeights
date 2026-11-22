@@ -13,8 +13,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "specialVendorContainerRefUnique",
-            "Object": "22D0ED:Fallout4.esm"
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bAllowMove",
+            "Data": true
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
@@ -23,23 +28,18 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WorkshopParent",
-            "Object": "02058E:Fallout4.esm"
+            "Name": "specialVendorContainerBase",
+            "Object": "1102FF:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "specialVendorContainerRefUnique",
+            "Object": "22D0ED:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptIntProperty",
             "Name": "specialVendorType",
             "Data": 1
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "specialVendorContainerBase",
-            "Object": "1102FF:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bAllowMove",
-            "Data": true
           }
         ]
       }

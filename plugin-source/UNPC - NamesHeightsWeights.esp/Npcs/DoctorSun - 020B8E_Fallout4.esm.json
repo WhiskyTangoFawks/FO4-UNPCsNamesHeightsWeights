@@ -13,23 +13,23 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BoughtSurgeryAV",
-            "Object": "043C95:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "AnimFaceArchetypePlayer",
             "Object": "0D755E:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "SurgeryGurney",
-            "Object": "019966:Fallout4.esm"
+            "Name": "BoughtSurgeryAV",
+            "Object": "043C95:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "SurgeonCost",
             "Object": "043C79:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "SurgeryGurney",
+            "Object": "019966:Fallout4.esm"
           }
         ]
       }

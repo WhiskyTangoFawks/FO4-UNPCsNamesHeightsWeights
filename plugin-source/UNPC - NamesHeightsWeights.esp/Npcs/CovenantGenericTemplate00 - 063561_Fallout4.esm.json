@@ -13,22 +13,22 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "assignedMultiResource",
             "Object": "000331:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bCommandable",
-            "Data": true
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WorkshopParent",
-            "Object": "02058E:Fallout4.esm"
+            "Name": "bAllowMove"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bAllowMove"
+            "Name": "bCommandable",
+            "Data": true
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",

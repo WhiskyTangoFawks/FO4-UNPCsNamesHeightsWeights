@@ -5,9 +5,12 @@
     "Flags": [
       "Small"
     ],
-    "Stats": {
-      "NextFormID": 1
-    },
-    "Author": ""
+    "Author": "",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      }
+    ]
   }
 }

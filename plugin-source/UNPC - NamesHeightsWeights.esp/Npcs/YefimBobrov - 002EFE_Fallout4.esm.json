@@ -13,11 +13,6 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "RentRoomCost",
-            "Object": "026A98:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "Bed",
             "Object": "1395C6:Fallout4.esm"
           },
@@ -25,6 +20,11 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "RentRoomAV",
             "Object": "10C92E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "RentRoomCost",
+            "Object": "026A98:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",

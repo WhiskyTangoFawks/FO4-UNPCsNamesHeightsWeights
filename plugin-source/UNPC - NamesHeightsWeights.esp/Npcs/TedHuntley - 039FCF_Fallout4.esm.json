@@ -12,24 +12,24 @@
         "Name": "workshopnpcscript",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bCommandable",
-            "Data": true
-          },
-          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "WorkshopParent",
             "Object": "02058E:Fallout4.esm"
           },
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bIsWorker",
-            "Data": true
-          },
-          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "assignedMultiResource",
             "Object": "000331:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bCommandable",
+            "Data": true
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bIsWorker",
+            "Data": true
           }
         ]
       }

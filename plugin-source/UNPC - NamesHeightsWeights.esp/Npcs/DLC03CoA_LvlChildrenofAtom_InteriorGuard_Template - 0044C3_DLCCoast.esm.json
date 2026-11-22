@@ -82,6 +82,18 @@
   "Items": [
     {
       "Item": {
+        "Item": "040807:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "04080C:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
         "Item": "0585A4:Fallout4.esm",
         "Count": 1
       }
@@ -95,18 +107,6 @@
     {
       "Item": {
         "Item": "22D0F8:Fallout4.esm",
-        "Count": 1
-      }
-    },
-    {
-      "Item": {
-        "Item": "040807:DLCCoast.esm",
-        "Count": 1
-      }
-    },
-    {
-      "Item": {
-        "Item": "04080C:DLCCoast.esm",
         "Count": 1
       }
     }

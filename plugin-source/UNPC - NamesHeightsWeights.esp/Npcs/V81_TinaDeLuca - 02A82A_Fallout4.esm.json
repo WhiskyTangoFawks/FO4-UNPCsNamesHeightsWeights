@@ -12,14 +12,14 @@
         "Name": "workshopnpcscript",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bCommandable",
-            "Data": true
-          },
-          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "WorkshopParent",
             "Object": "02058E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bAllowCaravan",
+            "Data": true
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
@@ -27,14 +27,14 @@
             "Data": true
           },
           {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bCommandable",
+            "Data": true
+          },
+          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "specialVendorContainerBase",
             "Object": "10FCC2:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bAllowCaravan",
-            "Data": true
           }
         ]
       }

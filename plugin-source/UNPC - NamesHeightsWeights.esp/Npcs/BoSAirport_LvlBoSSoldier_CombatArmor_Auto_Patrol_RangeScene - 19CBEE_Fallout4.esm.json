@@ -12,14 +12,14 @@
         "Name": "defaultrefondeath",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "myQuest",
-            "Object": "19D218:Fallout4.esm"
-          },
-          {
             "MutagenObjectType": "ScriptIntProperty",
             "Name": "StageToSet",
             "Data": 90
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "myQuest",
+            "Object": "19D218:Fallout4.esm"
           }
         ]
       }

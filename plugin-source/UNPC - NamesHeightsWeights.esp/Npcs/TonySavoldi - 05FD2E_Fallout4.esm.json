@@ -9,37 +9,8 @@
   "VirtualMachineAdapter": {
     "Scripts": [
       {
-        "Name": "workshopnpcscript",
-        "Properties": [
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bCommandable"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bWork24Hours",
-            "Data": true
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WorkshopParent",
-            "Object": "02058E:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bIsWorker",
-            "Data": true
-          }
-        ]
-      },
-      {
         "Name": "RentRoomScript",
         "Properties": [
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "RentRoomCost",
-            "Object": "026A98:Fallout4.esm"
-          },
           {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "Bed",
@@ -52,8 +23,37 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "RentRoomCost",
+            "Object": "026A98:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "RentRoomHours",
             "Object": "10C92B:Fallout4.esm"
+          }
+        ]
+      },
+      {
+        "Name": "workshopnpcscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bCommandable"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bIsWorker",
+            "Data": true
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bWork24Hours",
+            "Data": true
           }
         ]
       }

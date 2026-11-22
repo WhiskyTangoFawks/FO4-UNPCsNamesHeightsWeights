@@ -12,10 +12,6 @@
         "Name": "teleportactorscript",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "teleportInOnLoad"
-          },
-          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "TeleportInSpell",
             "Object": "062BDC:Fallout4.esm"
@@ -24,6 +20,10 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "TeleportOutSpell",
             "Object": "062BDB:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "teleportInOnLoad"
           }
         ]
       }

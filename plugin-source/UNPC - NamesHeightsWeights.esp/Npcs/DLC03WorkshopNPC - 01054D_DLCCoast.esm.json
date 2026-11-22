@@ -17,6 +17,11 @@
             "Object": "03166B:DLCCoast.esm"
           },
           {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          },
+          {
             "MutagenObjectType": "ScriptBoolProperty",
             "Name": "bAllowCaravan",
             "Data": true
@@ -25,11 +30,6 @@
             "MutagenObjectType": "ScriptBoolProperty",
             "Name": "bAllowMove",
             "Data": true
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WorkshopParent",
-            "Object": "02058E:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
@@ -53,6 +53,9 @@
   "DispositionBase": 35,
   "UseTemplateActors": "4355",
   "Factions": [
+    {
+      "Faction": "01055B:DLCCoast.esm"
+    },
     {
       "Faction": "0035DE:Fallout4.esm"
     },
@@ -120,9 +123,6 @@
     {
       "Faction": "1ABC45:Fallout4.esm",
       "Rank": -1
-    },
-    {
-      "Faction": "01055B:DLCCoast.esm"
     }
   ],
   "Voice": "013ADD:Fallout4.esm",
