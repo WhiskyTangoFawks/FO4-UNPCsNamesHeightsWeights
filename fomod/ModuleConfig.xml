@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>UNPCs - Names Heights Weights</moduleName>
+	<requiredInstallFiles>
+		<file source="UNPC - NamesHeightsWeights.esp" destination="UNPC - NamesHeightsWeights.esp"/>
+	</requiredInstallFiles>
+	<installSteps order="Explicit">
+		<installStep name="Patches">
+			<optionalFileGroups order="Explicit">
+				<group name="Patches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Lunar Fallout Overhaul">
+							<description>Carries Lunar Fallout Overhaul's edits to the NPCs this mod names. Needs DLCCoast.esm, LunarFalloutOverhaul.esp.</description>
+							<files>
+								<file source="UNPC - Lunar.esp" destination="UNPC - Lunar.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="LunarFalloutOverhaul.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Lunar Fallout Overhaul and Fresh Facials">
+							<description>Lunar Fallout Overhaul together with LFO Fresh Facials. Needs DLCCoast.esm, LunarFalloutOverhaul.esp, Facials.esp.</description>
+							<files>
+								<file source="UNPC - Lunar - Facials.esp" destination="UNPC - Lunar - Facials.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="LunarFalloutOverhaul.esp" state="Active"/>
+												<fileDependency file="Facials.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Lunar Fallout Overhaul and Unique Creatures">
+							<description>Lunar Fallout Overhaul together with Unique Creatures. Needs DLCworkshop01.esm, DLCCoast.esm, LunarFalloutOverhaul.esp, Unique NPCs - Creatures and Monsters.esp.</description>
+							<files>
+								<file source="UNPC - Lunar - ScalingTweaks.esp" destination="UNPC - Lunar - ScalingTweaks.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="LunarFalloutOverhaul.esp" state="Active"/>
+												<fileDependency file="Unique NPCs - Creatures and Monsters.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Lunar Fallout Overhaul and Courser Crusher">
+							<description>Lunar Fallout Overhaul together with Courser Crusher. Needs LunarFalloutOverhaul.esp, CourserCrusher.esp.</description>
+							<files>
+								<file source="UNPC - Lunar - CourserCrusher.esp" destination="UNPC - Lunar - CourserCrusher.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LunarFalloutOverhaul.esp" state="Active"/>
+												<fileDependency file="CourserCrusher.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="LFO Fresh Facials">
+							<description>Diversifies the heights and weights of the NPCs that the LFO version of Fresh Facials adds. Needs DLCCoast.esm, DLCNukaWorld.esm, LunarFalloutOverhaul.esp, Facials.esp.</description>
+							<files>
+								<file source="UNPC-LFOFacials.esp" destination="UNPC-LFOFacials.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCNukaWorld.esm" state="Active"/>
+												<fileDependency file="LunarFalloutOverhaul.esp" state="Active"/>
+												<fileDependency file="Facials.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Orphans of the Commonwealth">
+							<description>Randomised heights for Orphans of the Commonwealth. Needs Orphans.esp.</description>
+							<files>
+								<file source="UNPC-Orphans.esp" destination="UNPC-Orphans.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Orphans.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Better The Third Rail">
+							<description>Conflict resolution for Better The Third Rail. Needs TrainBar.esp.</description>
+							<files>
+								<file source="UNPC - TrainBar.esp" destination="UNPC - TrainBar.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="TrainBar.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Vault 81 Recruitment">
+							<description>Conflict resolution for Larrianna Kir's Vault 81 recruitment. Needs Vault81Recruitment.esl.</description>
+							<files>
+								<file source="UNPC - Vault81Recruitment.esp" destination="UNPC - Vault81Recruitment.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Vault81Recruitment.esl" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Kid in a Fridge - Peabody Family Settlers">
+							<description>Conflict resolution for Kid in a Fridge - Peabody Family Settlers. Use it only with that mod: the installer can't detect it.</description>
+							<files>
+								<file source="UNPC - KidInAFridgePeabodySettlers.esp" destination="UNPC - KidInAFridgePeabodySettlers.esp"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Sanctuary NPCs">
+							<description>Conflict resolution for Sanctuary NPCs. Use it only with that mod: the installer can't detect it.</description>
+							<files>
+								<file source="UNPC - SanctuaryNPCs.esp" destination="UNPC - SanctuaryNPCs.esp"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Immersive Drumlin Diner">
+							<description>Conflict resolution for Immersive Drumlin Diner. Use it only with that mod: the installer can't detect it.</description>
+							<files>
+								<file source="UNPC - ImmersiveDrumlinDiner.esp" destination="UNPC - ImmersiveDrumlinDiner.esp"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>

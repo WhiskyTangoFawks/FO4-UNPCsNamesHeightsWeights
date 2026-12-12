@@ -1,4 +1,6 @@
 {"version":1,"steps":[
-{"copy":["optional"]},
-{"compile":["UNPC - NamesHeightsWeights.esp","UNPC-LFOFacials.esp","UNPC-Orphans.esp","UNPC - KidInAFridgePeabodySettlers.esp","UNPC - Lunar - Facials.esp","UNPC - Lunar - ScalingTweaks.esp","UNPC - Lunar.esp","UNPC - SanctuaryNPCs.esp","UNPC - TrainBar.esp","UNPC - Vault81Recruitment.esp"]}
+{"compile":["UNPC - NamesHeightsWeights.esp","UNPC-LFOFacials.esp","UNPC-Orphans.esp","UNPC - KidInAFridgePeabodySettlers.esp","UNPC - Lunar - Facials.esp","UNPC - Lunar - ScalingTweaks.esp","UNPC - Lunar.esp","UNPC - SanctuaryNPCs.esp","UNPC - TrainBar.esp","UNPC - Vault81Recruitment.esp"]},
+{"copy":["fomod","UNPC - ImmersiveDrumlinDiner.esp","UNPC - Lunar - CourserCrusher.esp"]},
+{"command":["zip","-q","-r","-X","-FS","${source}/release.zip","."]},
+{"fomod":true}
 ]}

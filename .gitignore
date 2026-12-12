@@ -5,7 +5,9 @@
 !/plugin-source/
 !/plugin-source/**
 !/UNPCs\ -\ Names\ Heights\ Weights.manifest.json
-!/optional/
-!/optional/**
+!/UNPC\ -\ ImmersiveDrumlinDiner.esp
+!/UNPC\ -\ Lunar\ -\ CourserCrusher.esp
+!/fomod/
+!/fomod/**
 !/.github/
 !/.github/**
