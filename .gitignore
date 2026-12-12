@@ -7,3 +7,5 @@
 !/UNPCs\ -\ Names\ Heights\ Weights.manifest.json
 !/optional/
 !/optional/**
+!/.github/
+!/.github/**
